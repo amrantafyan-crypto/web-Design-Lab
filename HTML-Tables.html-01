@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>HTML Tables</title>
+  </head>
+  <body>
+    <h1>Student Grades</h1>
+    <table border="1">
+      <tr>
+      <th clospan="3" >Students Results</th>
+      </tr>
+    
+      <tr>
+        <th>Name</th>
+        <th>HTML</th>
+        <th>C++</th>
+    
+      <th>Department</th>
+      </tr>
+      <tr>
+        <td>Ahmed</td>
+        <td>95</td>
+        <td>90</td>
+        <td rowspan="2">AI</td>
+      </tr>
+      <tr>
+        <td>Ali</td>
+        <td>85</td>
+        <td>98</td>
+        
+      </tr>
+    </table>
+  </body>
+</html>
